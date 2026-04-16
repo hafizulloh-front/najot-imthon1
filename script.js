@@ -6,5 +6,26 @@
     
 //  }else{
 //     console.log("buson toq");
-    
+
 //  }
+
+//=================2
+
+// let kattasi = 120
+// let yuzlikxonasi = Math.trunc(kattasi / 100)
+// let onlikxonasi = Math.trunc(kattasi / 10 % 10)
+// let birlikxonasi = kattasi % 10
+
+// if (yuzlikxonasi > onlikxonasi && yuzlikxonasi > birlikxonasi) {
+//     console.log("yuzlikxonasi kattaroq");
+// }
+// else if (onlikxonasi > yuzlikxonasi && onlikxonasi > birlikxonasi) {
+//     console.log("onlikxonasi kattaroq");
+// }
+// else if (birlikxonasi > yuzlikxonasi && birlikxonasi > onlikxonasi) {
+//     console.log("birlikxonasi kattaroq");
+// }
+
+
+
+
