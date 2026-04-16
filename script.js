@@ -29,3 +29,15 @@
 
 
 
+//=================3
+
+// let sonishorasi = 0
+
+// if (sonishorasi > 0) {
+//     console.log("son musbat");
+// } else if (sonishorasi < 0) {
+//     console.log("son manfiy");
+// } else {
+//     console.log("son nolga teng");
+// }
+
