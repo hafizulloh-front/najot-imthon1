@@ -155,3 +155,38 @@
 //     console.log('faqat birxonali son kisitilsin');
 // }
 // console.log(str);
+
+
+//===========================5
+
+// let kabisayillari = 2024
+// if ((kabisayillari %4 ===0 && kabisayillari %100 != 0) || (kabisayillari % 400 == 0)) {
+//     console.log("kabisa yili");
+    
+// }else {
+//     console.log("kabisa yili emas");
+    
+// }
+
+//====================6
+
+// let kattasi = 49
+// let onlikxonasi = Math.trunc(kattasi / 10 % 10)
+// let birlikxonasi = kattasi % 10
+
+
+// if ( onlikxonasi > birlikxonasi) {
+//     console.log("onlikxonasi kattaroq");
+// }
+// else if ( birlikxonasi > onlikxonasi) {
+//     console.log("birlikxonasi kattaroq");
+// } 
+
+//====================7
+
+// let va const farqi letda elonqilngan ozgaruvchi qiymatini ozgartrsa boladi
+//const ozgarmaz ozgaruvchilar uchun 
+//var bu ozidan oldin chaqirlishi mumkun keyn
+//{} shunday qavuslar muammosi let shu qavus ichda yozilsa shu qavus ichda chaqirilishi kerak var da esa mumkun 
+//var da bir qiymatni qayta  elon qilish mum kun 
+
